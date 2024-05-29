@@ -6,3 +6,9 @@ Welcome to the motherTeresa wiki!
 ![Fa-Logo-2021-present](https://github.com/simeonPaunov/motherTeresa/assets/170634662/9d8a3a4e-83a4-43e7-845d-4997d2bf968b)
 ![gentle_formula_jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/3e0482e2-475c-4066-ad0b-4e404fb3424a)
 ![sustainable_packaging_jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/be5e5a4a-7fba-4281-b511-f80c6ce4f4a7)
+![sport_Deodorant_Jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/909b33fe-4e90-4160-a5e2-256cc147964e)
+![speedster_deoderant_jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/941884df-d832-4c07-9894-cd5b236e11f4)
+![kickoff_Deoderant_jpeg](https://github.co
+![floral_protect_jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/9332acce-8779-4a10-ad1a-71b939bdebe5)
+m/simeonPaunov/motherTeresa/assets/170634662/222bf86c-633e-480e-a6fc-cb8f779ebef0)
+
