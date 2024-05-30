@@ -11,4 +11,5 @@ Welcome to the motherTeresa wiki!
 ![kickoff_Deoderant_jpeg](https://github.co
 ![floral_protect_jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/9332acce-8779-4a10-ad1a-71b939bdebe5)
 m/simeonPaunov/motherTeresa/assets/170634662/222bf86c-633e-480e-a6fc-cb8f779ebef0)
+![image-from-rawpixel-id-3286119-jpeg](https://github.com/simeonPaunov/motherTeresa/assets/170634662/ed1db3da-6938-4491-a20e-e096442a9280)
 
